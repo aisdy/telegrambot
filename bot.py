@@ -14,7 +14,7 @@ bot = telebot.TeleBot(BOT_TOKEN)
 
 @bot.message_handler(commands=['start'])
 def start(message):
-    bot.reply_to(message, "Привет! 🤖 Я бот на Groq LLaMA 3. Задай мне вопрос!")
+    bot.reply_to(message, "Ассаламу алейкум братьям мусульманам, а остальным соболезную!")
 
 @bot.message_handler(func=lambda message: True)
 def chat_with_ai(message):
@@ -28,7 +28,7 @@ def chat_with_ai(message):
     data = {
        "model": "llama-3.1-8b-instant",
         "messages": [
-            {"role": "system", "content": "Ты дружелюбный и умный ассистент. Отвечай ясно и кратко."},
+            {"role": "system", "content": "Ты дружелюбный и умный ассистент. Отвечай ясно и кратко. И по делу."},
             {"role": "user", "content": user_input}
         ]
     }
